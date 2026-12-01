@@ -37,6 +37,11 @@ A focused RSS reader built for HarmonyOS.
 - Global products and indie hacking
 - Personal knowledge systems
 
+## Open-source projects
+
+- **[TroveTab](https://github.com/wbzhangyuan/trovetab)** — 本地优先、零追踪的 Chrome / Edge 新标签页扩展，直接将浏览器原生收藏夹变成清爽可定制的导航面板。  
+  Local-first, zero-tracking Chrome & Edge new-tab extension powered by your native browser bookmarks. ([Chrome Web Store](https://chromewebstore.google.com/detail/trovetab/ipggifdfodlpgeclcnkpgelmjgllpnlp) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fibadakenmmgehbfcdedhgmjmefcoggl))
+
 ## Tech & tools
 
 <p>
