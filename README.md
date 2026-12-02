@@ -69,14 +69,34 @@ A focused RSS reader built for HarmonyOS, available on the Huawei AppGallery.
 ## Tech & tools
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HarmonyOS-000000?style=flat-square&logo=huawei&logoColor=white" alt="HarmonyOS" />
-  <img src="https://img.shields.io/badge/AI_Agents-6D28D9?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,cloudflare,py,sqlite,git&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,cloudflare,py,sqlite,git&theme=light" />
+    <img alt="TypeScript, Next.js, React, Tailwind CSS, Cloudflare, Python, SQLite, Git" src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,cloudflare,py,sqlite,git&theme=light" />
+  </picture>
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/HarmonyOS-111827?style=flat-square&logo=huawei&logoColor=white" alt="HarmonyOS" />
+  <img src="https://img.shields.io/badge/Chrome_Extensions-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
+  <img src="https://img.shields.io/badge/AI_Agents-4F46E5?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
+</p>
+
+## GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wbzhangyuan/wbzhangyuan/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wbzhangyuan/wbzhangyuan/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/wbzhangyuan/wbzhangyuan/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br />
+
+<img alt="GitHub profile activity summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wbzhangyuan&theme=transparent" />
+
+</div>
 
 ## Working principles
 
