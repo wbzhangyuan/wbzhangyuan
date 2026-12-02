@@ -4,7 +4,6 @@
 
 ### AI Product Builder · Indie Hacker · Writer
 
-用 AI、产品和代码，把知识变成真正可用的工具。  
 Building useful products with AI, product thinking, and code.
 
 [![Website](https://img.shields.io/badge/Website-wbzhangyuan.com-111827?style=flat-square&logo=safari&logoColor=white)](https://wbzhangyuan.com)
@@ -13,21 +12,47 @@ Building useful products with AI, product thinking, and code.
 
 </div>
 
----
+<details>
+<summary>简体中文</summary>
 
-## About me
+### 关于我
+
+用 AI、产品和代码，把知识变成真正可用的工具。
 
 - 🧭 正在探索 **AI 产品、独立开发与一人公司**
 - 🛠️ 关注 **AI 编程、HarmonyOS 应用、出海工具与个人效率**
 - ✍️ 持续记录真实的产品过程、工具体验和实践复盘
 - 🌱 相信小步验证、长期积累，以及做真正有人需要的产品
 
+### 正在做的事
+
+- **白泽 RSS**：一款已上架 HarmonyOS 应用市场的 RSS 阅读器。
+- **当前探索**：AI 辅助产品开发、HarmonyOS 应用、浏览器扩展与效率工具、出海产品与独立开发、个人知识体系。
+
+### 开源项目
+
+- **[TroveTab](https://github.com/wbzhangyuan/trovetab)** — 本地优先、零追踪的 Chrome / Edge 新标签页扩展，直接将浏览器原生收藏夹变成清爽可定制的导航面板。（[Chrome 应用商店](https://chromewebstore.google.com/detail/trovetab/ipggifdfodlpgeclcnkpgelmjgllpnlp) · [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/fibadakenmmgehbfcdedhgmjmefcoggl)）
+
+### 工作原则
+
+小步构建，尽早验证，记录过程，留住复利。
+
+</details>
+
+---
+
+## About me
+
+- 🧭 Exploring **AI products, indie hacking, and building a one-person company**
+- 🛠️ Focused on **AI coding, HarmonyOS apps, global web tools, and personal productivity**
+- ✍️ Documenting real product journeys, tool experiments, and honest retrospectives
+- 🌱 Focused on small experiments, steady iteration, and products people genuinely use
+
 ## What I'm building
 
-### 白泽 RSS
+### Baize RSS (白泽 RSS)
 
-一款已上架 HarmonyOS 应用市场的 RSS 阅读器。  
-A focused RSS reader built for HarmonyOS.
+A focused RSS reader built for HarmonyOS, available on the Huawei AppGallery.
 
 ### Current explorations
 
@@ -39,8 +64,7 @@ A focused RSS reader built for HarmonyOS.
 
 ## Open-source projects
 
-- **[TroveTab](https://github.com/wbzhangyuan/trovetab)** — 本地优先、零追踪的 Chrome / Edge 新标签页扩展，直接将浏览器原生收藏夹变成清爽可定制的导航面板。  
-  Local-first, zero-tracking Chrome & Edge new-tab extension powered by your native browser bookmarks. ([Chrome Web Store](https://chromewebstore.google.com/detail/trovetab/ipggifdfodlpgeclcnkpgelmjgllpnlp) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fibadakenmmgehbfcdedhgmjmefcoggl))
+- **[TroveTab](https://github.com/wbzhangyuan/trovetab)** — Local-first, zero-tracking Chrome & Edge new-tab extension powered by your native browser bookmarks. ([Chrome Web Store](https://chromewebstore.google.com/detail/trovetab/ipggifdfodlpgeclcnkpgelmjgllpnlp) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fibadakenmmgehbfcdedhgmjmefcoggl))
 
 ## Tech & tools
 
