@@ -32,6 +32,7 @@ Building useful products with AI, product thinking, and code.
 ### 开源项目
 
 - **[TroveTab](https://github.com/wbzhangyuan/trovetab)** — 本地优先、零追踪的 Chrome / Edge 新标签页扩展，直接将浏览器原生收藏夹变成清爽可定制的导航面板。（[Chrome 应用商店](https://chromewebstore.google.com/detail/trovetab/ipggifdfodlpgeclcnkpgelmjgllpnlp) · [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/fibadakenmmgehbfcdedhgmjmefcoggl)）
+- **[ZyShot（指影截图）](https://github.com/wbzhangyuan/zyshot)** — 基于 Tauri 2 与 Rust 的轻量跨平台桌面截图工具，支持滚动长截图、悬浮贴图、本地 OCR 选字与离线英译中。
 
 ### 工作原则
 
@@ -65,6 +66,7 @@ A focused RSS reader built for HarmonyOS, available on the Huawei AppGallery.
 ## Open-source projects
 
 - **[TroveTab](https://github.com/wbzhangyuan/trovetab)** — Local-first, zero-tracking Chrome & Edge new-tab extension powered by your native browser bookmarks. ([Chrome Web Store](https://chromewebstore.google.com/detail/trovetab/ipggifdfodlpgeclcnkpgelmjgllpnlp) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fibadakenmmgehbfcdedhgmjmefcoggl))
+- **[ZyShot](https://github.com/wbzhangyuan/zyshot)** — Lightweight, local-first desktop screenshot tool for macOS & Windows (Tauri 2 + Rust) with scrolling capture, screen pinning, native OCR text selection, and offline EN→ZH translation.
 
 ## Tech & tools
 
