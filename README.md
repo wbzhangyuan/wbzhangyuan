@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Zhangyuan 👋
+# Hi, I'm Zhang Yuan 👋
 
 ### AI Product Builder · Indie Hacker · Writer
 
